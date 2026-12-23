@@ -1,0 +1,323 @@
+{
+ "video": "his-girl-friday",
+ "questions": [
+  {
+   "kind": "described",
+   "q": "the governor can't be reached because he's on a fishing trip",
+   "at": [
+    [
+     "2:55",
+     "3:45"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "their best writer is away because his wife is having a baby",
+   "at": [
+    [
+     "8:35",
+     "9:17"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "he says giving up journalism would destroy her",
+   "at": [
+    [
+     "9:50",
+     "10:42"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "ordering sandwiches for lunch",
+   "at": [
+    [
+     "14:46",
+     "15:28"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "adding rum to the coffee",
+   "at": [
+    [
+     "17:45",
+     "18:12"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "the mayor would do anything to win votes",
+   "at": [
+    [
+     "20:15",
+     "20:50"
+    ],
+    [
+     "54:55",
+     "55:37"
+    ],
+    [
+     "85:35",
+     "85:55"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "she'd feel guilty forever if the man was executed",
+   "at": [
+    [
+     "21:35",
+     "22:18"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "she shows off her train tickets",
+   "at": [
+    [
+     "25:50",
+     "26:30"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "asking people not to use his silly nickname",
+   "at": [
+    [
+     "40:48",
+     "41:12"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "betting on how long the marriage will last",
+   "at": [
+    [
+     "42:34",
+     "43:08"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "a baby is born in a police van and they check whether it's the fugitive",
+   "at": [
+    [
+     "51:25",
+     "52:10"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "reporters mock the sheriff about being a communist",
+   "at": [
+    [
+     "53:33",
+     "54:16"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "she demands her fiancé's wallet back",
+   "at": [
+    [
+     "58:18",
+     "59:02"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "asking the man hiding in the desk if he can breathe",
+   "at": [
+    [
+     "72:02",
+     "72:28"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "their car crashed into a police car",
+   "at": [
+    [
+     "75:45",
+     "76:46"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "recruiting tough guys to move the furniture",
+   "at": [
+    [
+     "78:08",
+     "78:50"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "a man refuses the job he was bribed with",
+   "at": [
+    [
+     "84:48",
+     "85:38"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "he was arrested for carrying counterfeit money",
+   "at": [
+    [
+     "89:00",
+     "89:44"
+    ]
+   ]
+  },
+  {
+   "kind": "line",
+   "q": "two places to fish, the atlantic and the pacific",
+   "at": [
+    [
+     "2:55",
+     "3:45"
+    ]
+   ]
+  },
+  {
+   "kind": "line",
+   "q": "double crossing chimpanzee",
+   "at": [
+    [
+     "43:10",
+     "43:55"
+    ]
+   ]
+  },
+  {
+   "kind": "line",
+   "q": "shoot right through the desk",
+   "at": [
+    [
+     "82:15",
+     "82:58"
+    ]
+   ]
+  },
+  {
+   "kind": "line",
+   "q": "white haired, lavender and old lace",
+   "at": [
+    [
+     "28:36",
+     "29:17"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "two women in a dark room",
+   "at": [
+    [
+     "61:03",
+     "62:25"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "a table covered in telephones with nobody around",
+   "at": [
+    [
+     "47:03",
+     "47:28"
+    ],
+    [
+     "68:08",
+     "68:22"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "a busy newspaper office",
+   "at": [
+    [
+     "1:02",
+     "2:58"
+    ],
+    [
+     "12:45",
+     "14:35"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "an elderly lady in a hat",
+   "at": [
+    [
+     "64:22",
+     "65:15"
+    ],
+    [
+     "66:00",
+     "66:48"
+    ],
+    [
+     "81:25",
+     "82:22"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "a crowd of men in hats around a woman",
+   "at": [
+    [
+     "64:45",
+     "65:15"
+    ],
+    [
+     "78:55",
+     "80:55"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "a jail cell seen from high above",
+   "at": [
+    [
+     "32:30",
+     "32:58"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "a prisoner sitting in a work shirt",
+   "at": [
+    [
+     "44:35",
+     "45:02"
+    ]
+   ]
+  }
+ ]
+}

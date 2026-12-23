@@ -1,0 +1,42 @@
+:root{--desk:#dfe3e6;--sheet:#f7f8f9;--ink:#14181c;--soft:#56616b;--line:#b9c1c8;--mark:#ffe14d;--mark-deep:#e5b800}
+*{box-sizing:border-box;margin:0}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+body{background:var(--desk);color:var(--ink);font:16px/1.45 Bahnschrift,"DIN Alternate","Segoe UI",system-ui,sans-serif;min-height:100dvh;padding:20px clamp(16px,3vw,44px) 40px;max-width:1680px;margin:auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:36px}
+h1{font-size:17px;font-weight:600}
+select{font:inherit;color:inherit;background:var(--sheet);border:1px solid var(--line);padding:6px 10px}
+#ask{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin:10px 0 24px;border-bottom:3px solid var(--ink)}
+#q{flex:1 1 420px;min-width:0;font:inherit;font-size:clamp(24px,2.7vw,44px);font-weight:300;line-height:1.2;color:inherit;background:none;border:0;padding:10px 0;outline:0}
+#q::placeholder{color:#7b8791}
+#ask:focus-within{border-color:var(--mark-deep)}
+#q::-webkit-search-cancel-button{display:none}
+fieldset{border:0;padding:0;display:flex;gap:4px}
+fieldset label{padding:7px 12px;cursor:pointer;color:var(--soft)}
+fieldset input{position:absolute;opacity:0}
+fieldset label:has(:checked){background:var(--mark);color:var(--ink)}
+fieldset label:has(:focus-visible){outline:2px solid var(--ink)}
+button{font:inherit;cursor:pointer;color:inherit;background:none;border:0;text-align:inherit}
+#ask button{background:var(--ink);color:#fff;padding:9px 24px}
+#ask button:hover{background:#333c44}
+:is(button,select):focus-visible{outline:3px solid var(--mark-deep);outline-offset:2px}
+main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(340px,1fr);gap:28px;align-items:start}
+#watch{position:sticky;top:20px}
+video{display:block;width:100%;aspect-ratio:4/3;max-height:calc(100dvh - 130px);background:#000}
+#strip{position:relative;height:46px;margin-top:10px;background:var(--sheet);border:1px solid var(--line)}
+#strip button{position:absolute;bottom:0;width:14px;margin-left:-7px;height:100%;display:flex;align-items:flex-end;justify-content:center;padding:0}
+#strip button::after{content:"";width:5px;height:var(--h);background:var(--mark-deep)}
+#strip button:is(:hover,.on)::after{background:var(--ink);width:7px}
+#head{position:absolute;inset:-4px auto -4px 0;width:2px;background:#c4342b;pointer-events:none;z-index:1}
+#ends{display:flex;justify-content:space-between;color:var(--soft);font-size:14px;margin-top:6px}
+#status{color:var(--soft);min-height:1.5em;margin-bottom:8px}
+#list{list-style:none;padding:0;display:grid;gap:8px}
+#list button{display:grid;grid-template-columns:132px 1fr;gap:14px;width:100%;background:var(--sheet);border:1px solid transparent;padding:8px}
+#list button:hover{border-color:var(--line)}
+#list button.on{border-color:var(--ink)}
+#list img{width:132px;aspect-ratio:4/3;object-fit:cover;background:#000;display:block}
+.when{display:flex;gap:10px;align-items:baseline;font-variant-numeric:tabular-nums;font-weight:600}
+.when small{font-weight:400;color:var(--soft);font-size:14px}
+.lines{font-size:15px;color:var(--soft);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+mark{background:var(--mark);color:var(--ink);box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:0 2px}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr);gap:16px}#watch{top:0;background:var(--desk);z-index:2;padding-bottom:8px}video{max-height:42dvh}#strip{height:34px}#ask button{flex:1}}

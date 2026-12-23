@@ -1,0 +1,149 @@
+{
+ "video": "his-girl-friday",
+ "questions": [
+  {
+   "kind": "action",
+   "q": "puts his hat on",
+   "at": [
+    [
+     "12:50",
+     "12:55"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "a woman takes off her coat",
+   "at": [
+    [
+     "25:36",
+     "25:44"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "carrying an old woman away",
+   "at": [
+    [
+     "66:28",
+     "66:44"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "a man points a gun at someone",
+   "at": [
+    [
+     "59:03",
+     "60:10"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "a woman tears up paper",
+   "at": [
+    [
+     "43:33",
+     "43:42"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "fixing her hat with her hands",
+   "at": [
+    [
+     "23:40",
+     "23:44"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "a man opens a rolltop desk",
+   "at": [
+    [
+     "66:13",
+     "66:19"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "a woman walks through the office greeting people",
+   "at": [
+    [
+     "2:11",
+     "2:33"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "pulling the window blind",
+   "at": [
+    [
+     "63:34",
+     "63:42"
+    ],
+    [
+     "75:11",
+     "75:17"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "a woman pulls off her hat while sitting",
+   "at": [
+    [
+     "75:06",
+     "75:11"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "reading a newspaper while someone talks to him",
+   "at": [
+    [
+     "32:21",
+     "32:36"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "a woman sits down at a desk",
+   "at": [
+    [
+     "76:24",
+     "76:30"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "two men shake hands and one leaves",
+   "at": [
+    [
+     "32:00",
+     "32:09"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "a man takes money out and hands it over",
+   "at": [
+    [
+     "23:45",
+     "23:57"
+    ]
+   ]
+  }
+ ]
+}

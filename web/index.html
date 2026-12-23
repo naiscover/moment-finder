@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moment Finder</title>
+<meta name="description" content="Search a long video by describing what happened.">
+<link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Moment Finder</h1>
+  <select id="videos" aria-label="Video" hidden></select>
+</header>
+<form id="ask" role="search">
+  <label for="q" class="sr">Describe the moment</label>
+  <input id="q" type="search" placeholder="Describe the moment" maxlength="200" autocomplete="off" spellcheck="false" autofocus>
+  <fieldset><legend class="sr">Search in</legend>
+    <label><input type="radio" name="mode" value="both" checked>Everything</label>
+    <label><input type="radio" name="mode" value="said">Said</label>
+    <label><input type="radio" name="mode" value="seen">Seen</label>
+  </fieldset>
+  <button>Find</button>
+</form>
+<main>
+  <section id="watch" aria-label="Video">
+    <video id="video" controls playsinline preload="metadata"></video>
+    <div id="strip"><i id="head"></i></div>
+    <div id="ends"><span id="film"></span><span id="length"></span></div>
+  </section>
+  <section id="found" aria-label="Moments"><p id="status" role="status"></p><ol id="list"></ol></section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

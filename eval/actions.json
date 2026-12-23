@@ -1,0 +1,149 @@
+{
+ "video": "his-girl-friday",
+ "questions": [
+  {
+   "kind": "action",
+   "q": "takes hat off",
+   "at": [
+    [
+     "12:53",
+     "13:01"
+    ],
+    [
+     "75:06",
+     "75:11"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "a man shaving with a towel round his neck",
+   "at": [
+    [
+     "2:36",
+     "2:51"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "a man rubs his hurt leg in the doorway",
+   "at": [
+    [
+     "39:34",
+     "39:41"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "a woman struggles to put her coat on",
+   "at": [
+    [
+     "43:53",
+     "44:15"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "a woman tries one phone and then the other",
+   "at": [
+    [
+     "52:20",
+     "52:50"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "a woman jumps out of a window",
+   "at": [
+    [
+     "65:46",
+     "65:53"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "a woman opens the window and leans out",
+   "at": [
+    [
+     "26:32",
+     "26:40"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "picking something up off the floor",
+   "at": [
+    [
+     "32:29",
+     "32:35"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "a woman wiping away tears",
+   "at": [
+    [
+     "37:27",
+     "37:39"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "a man helps another man with his coat",
+   "at": [
+    [
+     "31:46",
+     "31:58"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "men crowd to the window and look down",
+   "at": [
+    [
+     "65:49",
+     "66:02"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "a woman grabs a man by his jacket",
+   "at": [
+    [
+     "75:47",
+     "75:56"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "shaking hands with an old man",
+   "at": [
+    [
+     "13:07",
+     "13:12"
+    ]
+   ]
+  },
+  {
+   "kind": "action",
+   "q": "lighting a cigarette in the prison cage",
+   "at": [
+    [
+     "33:08",
+     "33:15"
+    ]
+   ]
+  }
+ ]
+}

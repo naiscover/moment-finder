@@ -1,0 +1,507 @@
+{
+ "video": "his-girl-friday",
+ "questions": [
+  {
+   "kind": "described",
+   "q": "he offers her more money to stay at the newspaper",
+   "at": [
+    [
+     "9:10",
+     "9:58"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "she explains what her fiancé does for a living",
+   "at": [
+    [
+     "10:42",
+     "11:25"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "he pretends to mistake an old man for her fiancé",
+   "at": [
+    [
+     "13:15",
+     "14:05"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "teasing someone for being prepared for rain",
+   "at": [
+    [
+     "14:06",
+     "14:46"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "the waiter gets kicked under the table by accident",
+   "at": [
+    [
+     "17:28",
+     "17:52"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "talking about where they'll live after the wedding",
+   "at": [
+    [
+     "16:15",
+     "16:55"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "how life insurance looks after your widow when you die",
+   "at": [
+    [
+     "16:49",
+     "17:40"
+    ],
+    [
+     "27:40",
+     "29:20"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "the prisoner says he isn't crazy",
+   "at": [
+    [
+     "32:46",
+     "33:26"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "asking the condemned man why he fired the gun",
+   "at": [
+    [
+     "34:00",
+     "34:49"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "a woman angrily scolds the reporters for writing lies about her",
+   "at": [
+    [
+     "36:13",
+     "38:10"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "reporters want the execution moved earlier for their deadline",
+   "at": [
+    [
+     "39:50",
+     "40:50"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "she quits by yelling at her boss on the phone",
+   "at": [
+    [
+     "43:05",
+     "44:20"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "a prisoner breaks out of jail",
+   "at": [
+    [
+     "45:50",
+     "47:55"
+    ],
+    [
+     "49:27",
+     "50:09"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "giving government jobs to relatives",
+   "at": [
+    [
+     "25:05",
+     "25:28"
+    ],
+    [
+     "48:00",
+     "48:47"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "arranging for fake cash",
+   "at": [
+    [
+     "50:45",
+     "51:28"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "bribing a messenger with a better paid job",
+   "at": [
+    [
+     "56:17",
+     "57:36"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "the order to kill the fugitive on sight",
+   "at": [
+    [
+     "57:36",
+     "58:19"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "she convinces the gunman to put his weapon down",
+   "at": [
+    [
+     "59:02",
+     "60:10"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "her future mother-in-law complains about missing the trains",
+   "at": [
+    [
+     "64:31",
+     "65:12"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "a woman throws herself out of the window",
+   "at": [
+    [
+     "65:25",
+     "66:30"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "praising a reporter's terrible poetry",
+   "at": [
+    [
+     "73:15",
+     "75:20"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "the kidnapping victim accuses the editor",
+   "at": [
+    [
+     "81:20",
+     "82:25"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "he admits he was jealous of the other man",
+   "at": [
+    [
+     "88:15",
+     "88:50"
+    ]
+   ]
+  },
+  {
+   "kind": "described",
+   "q": "planning their honeymoon",
+   "at": [
+    [
+     "5:49",
+     "6:34"
+    ],
+    [
+     "90:24",
+     "91:05"
+    ]
+   ]
+  },
+  {
+   "kind": "line",
+   "q": "cat had kittens again",
+   "at": [
+    [
+     "2:16",
+     "2:58"
+    ]
+   ]
+  },
+  {
+   "kind": "line",
+   "q": "i jumped out that window long ago",
+   "at": [
+    [
+     "3:43",
+     "4:25"
+    ]
+   ]
+  },
+  {
+   "kind": "line",
+   "q": "had his house painted by the fire department",
+   "at": [
+    [
+     "68:36",
+     "69:17"
+    ]
+   ]
+  },
+  {
+   "kind": "line",
+   "q": "production for use",
+   "at": [
+    [
+     "34:00",
+     "34:49"
+    ],
+    [
+     "41:50",
+     "42:36"
+    ],
+    [
+     "59:02",
+     "59:44"
+    ]
+   ]
+  },
+  {
+   "kind": "line",
+   "q": "livingston discovered stanley",
+   "at": [
+    [
+     "67:14",
+     "67:55"
+    ]
+   ]
+  },
+  {
+   "kind": "line",
+   "q": "put hitler on the funny pages",
+   "at": [
+    [
+     "70:30",
+     "71:19"
+    ]
+   ]
+  },
+  {
+   "kind": "line",
+   "q": "cod liver oil for the babies",
+   "at": [
+    [
+     "43:50",
+     "44:20"
+    ]
+   ]
+  },
+  {
+   "kind": "line",
+   "q": "you've got a brain like a pancake",
+   "at": [
+    [
+     "67:05",
+     "67:30"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "people eating at a restaurant table",
+   "at": [
+    [
+     "14:40",
+     "24:10"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "a prisoner behind a wire cage",
+   "at": [
+    [
+     "32:30",
+     "34:55"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "a woman getting out of a taxi",
+   "at": [
+    [
+     "41:30",
+     "42:08"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "men playing cards around a table",
+   "at": [
+    [
+     "24:05",
+     "27:20"
+    ],
+    [
+     "30:30",
+     "30:50"
+    ],
+    [
+     "35:00",
+     "36:20"
+    ],
+    [
+     "38:15",
+     "39:05"
+    ],
+    [
+     "40:00",
+     "40:55"
+    ],
+    [
+     "42:05",
+     "42:55"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "men with rifles in the dark",
+   "at": [
+    [
+     "46:08",
+     "46:52"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "a woman lying on the ground at night, seen from above",
+   "at": [
+    [
+     "65:36",
+     "66:00"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "a police officer next to jail bars",
+   "at": [
+    [
+     "40:48",
+     "41:15"
+    ],
+    [
+     "54:33",
+     "55:00"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "close-up of a man in glasses on the telephone",
+   "at": [
+    [
+     "82:38",
+     "83:03"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "opening credits with the actors' names",
+   "at": [
+    [
+     "0:00",
+     "1:02"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "the end title card",
+   "at": [
+    [
+     "91:00",
+     "91:45"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "a woman at the window with her back to us",
+   "at": [
+    [
+     "6:28",
+     "6:55"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "the front desk of a police station",
+   "at": [
+    [
+     "51:38",
+     "52:12"
+    ]
+   ]
+  },
+  {
+   "kind": "seen",
+   "q": "a man with a moustache in a bowler hat",
+   "at": [
+    [
+     "55:00",
+     "57:40"
+    ],
+    [
+     "84:42",
+     "86:58"
+    ]
+   ]
+  }
+ ]
+}
